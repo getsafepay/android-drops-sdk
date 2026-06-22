@@ -28,6 +28,7 @@ data class SafepayPayerAuthenticationConfiguration(
 data class PayerAuthenticationData(
     val tracker: String,
     val requestId: String? = null,
+    val errorMessage: String? = null,
 )
 
 data class PayerAuthenticationErrorData(
