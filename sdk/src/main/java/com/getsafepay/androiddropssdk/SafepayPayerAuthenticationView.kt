@@ -254,6 +254,7 @@ class SafepayPayerAuthenticationView @JvmOverloads constructor(
             tracker = detail?.optString("tracker").takeUnless { it.isNullOrBlank() }
                 ?: configuration?.tracker.orEmpty(),
             requestId = detail?.optString("request_id").takeUnless { it.isNullOrBlank() },
+            errorMessage = detail?.optString("errorMessage").takeUnless { it.isNullOrBlank() },
         )
     }
 
